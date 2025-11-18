@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crowell Wellness</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Roboto&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --header-text-color: #FFFFFF;
+      --primary-color: #2F6B41;
+      --accent-color: #A7A292;
+      --background-color: #F0EAF4;
+      --text-color: #333333;
+      --card-bg: #FAF9F6;
+      --button-color: #2F6B41;
+      --button-hover: #245634;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      margin: 0;
+      padding: 0;
+      color: var(--text-color);
+      background: var(--background-color);
+      line-height: 1.6;
+    }
+
+    header {
+      background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+      padding: 100px 20px;
+      text-align: center;
+      color: var(--header-text-color);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 3rem;
+      font-family: 'Poppins', sans-serif;
+      color: var(--header-text-color);
+      text-shadow: 1px 1px 6px rgba(0,0,0,0.5);
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+      color: var(--header-text-color);
+      text-shadow: 1px 1px 6px rgba(0,0,0,0.5);
+    }
+
+    nav {
+      text-align: center;
+      padding: 15px 0;
+      background: var(--background-color);
+      border-bottom: 1px solid #eee;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: var(--text-color);
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: var(--primary-color); }
+
+    section {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: auto;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeIn 1s forwards;
+      color: var(--text-color);
+    }
+
+    .about-content {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .about-content img {
+      max-width: 100%;
+      border-radius: 12px;
+    }
+
+    .reviews {
+      background: var(--card-bg);
+      padding: 60px 20px;
+      border-radius: 12px;
+      color: var(--text-color);
+    }
+    .review-item {
+      margin-bottom: 30px;
+      padding: 25px;
+      background: var(--background-color);
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+      color: var(--text-color);
+    }
+    .review-item:hover { transform: translateY(-4px); }
+
+    h2 {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+      color: var(--primary-color);
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .icon-leaf { width: 24px; height: 24px; fill: var(--accent-color); }
+    .icon-meditation { width: 24px; height: 24px; fill: var(--accent-color); }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 500px;
+      color: var(--text-color);
+    }
+    input, textarea {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+      background: var(--card-bg);
+      color: var(--text-color);
+    }
+    button {
+      padding: 14px;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+      background: var(--button-color);
+      color: white;
+      transition: background 0.3s;
+    }
+    button:hover { background: var(--button-hover); }
+
+    .cta-text {
+      text-align: center;
+      font-size: 1.2rem;
+      margin-bottom: 40px;
+      padding: 40px 20px;
+      background: linear-gradient(135deg, #E6F0E8, #F0EAF4);
+      border-radius: 12px;
+      color: var(--text-color);
+    }
+
+    .cta-text strong {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+      color: var(--primary-color);
+    }
+
+    footer {
+      text-align: center;
+      padding: 50px 20px;
+      background: var(--card-bg);
+      margin-top: 40px;
+      border-top: 1px solid #eee;
+      color: var(--text-color);
+    }
+
+    @keyframes fadeIn {
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Crowell Wellness</h1>
+    <p>Holistic Health Coaching for Mind, Body, and Lifestyle</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2><svg class="icon-leaf" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C10 7 6 10 2 12c4 2 8 5 10 10 2-5 6-8 10-10-4-2-8-5-10-10z"/></svg> About Crowell Wellness</h2>
+    <div class="about-content">
+      <p>With over 15 years of holistic coaching experience, Crowell Wellness takes a whole-person approach to well-being. My philosophy blends mindset, nutrition, lifestyle alignment, and personal empowerment to help clients create the healthiest and most aligned version of themselves.</p>
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80" alt="Nature wellness image">
+      <p>I hold extensive training and certifications in holistic wellness practices, integrative coaching, and personal development methodologies. My work focuses on helping individuals reduce stress, improve clarity, and cultivate healthier habits that support long-term well‑being.</p>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews">
+    <h2><svg class="icon-meditation" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C10 6 6 10 2 12c4 2 8 6 10 10 2-4 6-8 10-10-4-2-8-6-10-10z"/></svg> Client Reviews</h2>
+
+    <div class="review-item">
+      <p><strong>Sarah M.</strong></p>
+      <p>“Working with Crowell Wellness transformed my life. I learned how to manage stress, build healthier routines, and finally feel grounded again. Truly life-changing.”</p>
+    </div>
+
+    <div class="review-item">
+      <p><strong>Jessica L.</strong></p>
+      <p>“Her guidance helped me reconnect with myself and build habits that actually stick. So grateful for the support and insight.”</p>
+    </div>
+
+    <div class="review-item">
+      <p><strong>Maria R.</strong></p>
+      <p>“A compassionate, knowledgeable coach who really understands holistic wellness. Highly recommend to anyone seeking balance and clarity.”</p>
+    </div>
+  </section>
+
+  <section class="cta-text">
+    Wellness starts within, and your journey begins here. 🌿 Connect with Crowell Wellness for a free consultation and discover tailored health packages. <strong>Let’s create a more vibrant, balanced, and empowered you — together.</strong>
+  </section>
+
+  <section id="contact">
+    <h2><svg class="icon-leaf" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C10 7 6 10 2 12c4 2 8 5 10 10 2-5 6-8 10-10-4-2-8-5-10-10z"/></svg> Contact</h2>
+    <p>Have questions or want to leave a review? Reach out below:</p>
+    <p><strong>Email:</strong> crowellwellness@gmail.com</p>
+    <p><strong>Phone:</strong> (865) 263-2023</p>
+
+    <form action="https://formspree.io/f/yourformcode" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Crowell Wellness. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
